@@ -9,7 +9,7 @@
 
 ### 模型
 
-新增 7 个业界领先的时序深度学习模型：
+新增7个业界领先的时序深度学习模型：
 
 - [LSTNet](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/lstnet.py)
 - [MLP](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/mlp.py)
@@ -21,6 +21,6 @@
 
 ### 安装
 
-- 支持 Python 3.7+
+- 支持 Python 3.7 / 3.8 / 3.9
 - 支持 PaddlePaddle 2.3.0+
-- 预购建的Docker镜像：registry.baidubce.com/paddlets/paddlets:0.1.0
+- 预构建的Docker镜像：registry.baidubce.com/paddlets/paddlets:0.1.0
