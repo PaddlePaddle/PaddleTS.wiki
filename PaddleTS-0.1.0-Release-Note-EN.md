@@ -22,4 +22,4 @@ Introduced 7 state-of-the-art deep learning models.
 
 - Supports Python 3.7+
 - Supports PaddlePaddle 2.3.0+
-- Pre-built Docker image: registry.baidubce.com/paddlets/paddlets:0.1.0
+- Pre-built Docker Image: registry.baidubce.com/paddlets/paddlets:0.1.0
