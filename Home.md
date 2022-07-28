@@ -1,8 +1,8 @@
 Welcome to PaddleTS wiki!
 
 ## PaddleTS Release Note
-* [0.1.0 Release Note EN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddlePaddle-0.1.0-Release-Note-EN)
-* [0.1.0 Release Note CN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddlePaddle-0.1.0-Release-Note-CN)
+* [0.1.0 Release Note EN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-0.1.0-Release-Note-EN)
+* [0.1.0 Release Note CN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-0.1.0-Release-Note-CN)
 
 
 ## Repository
