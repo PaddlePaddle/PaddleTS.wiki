@@ -23,3 +23,4 @@
 
 - 支持 Python 3.7+
 - 支持 PaddlePaddle 2.3.0+
+- 预购建的Docker镜像：registry.baidubce.com/paddlets/paddlets:0.1.0
