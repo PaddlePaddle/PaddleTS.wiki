@@ -10,3 +10,16 @@
 
 Introduced 7 state-of-the-art deep learning models.
 
+- [LSTNet](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/lstnet.py)
+- [MLP](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/mlp.py)
+- [NBEATS](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/nbeats.py)
+- [NHiTS](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/nhits.py)
+- [RNN](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/rnn.py)
+- [TCN](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/tcn.py)
+- [Transformer](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/dl/paddlepaddle/transformer.py)
+
+### Environment Setup
+
+- Supports Python 3.7+
+- Supports PaddlePaddle 2.3.0+
+- Pre-built Docker image: 
