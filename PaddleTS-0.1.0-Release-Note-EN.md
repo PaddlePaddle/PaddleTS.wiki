@@ -1,3 +1,1 @@
-## New Features
-
-TODO.
+PaddleTS 0.1.0 Release Note.
