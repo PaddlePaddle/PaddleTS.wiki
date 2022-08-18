@@ -1,2 +1,2 @@
 ## 修复
-paddleTS支持任意 paddlepaddle >= 2.3.0 版本。
+PaddleTS 支持 paddlepaddle >= 2.3.0 的版本。
