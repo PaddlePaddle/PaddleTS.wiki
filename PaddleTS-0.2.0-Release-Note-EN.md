@@ -19,8 +19,11 @@ We have introduced 2 state-of-the-art deep learning models, DeepAR and TS2Vec, f
 
 PaddleTS published a tutorial to guide developers [run on GPU devices](https://github.com/PaddlePaddle/PaddleTS/blob/0.2.0/docs/source/get_started/run_on_gpu.rst).
 Meanwhile, PaddleTS also have pre-built gpu-capable docker image:
+
 registry.baidubce.com/paddlets/paddlets:0.2.0-gpu-paddle2.3.2-cuda11.2-cudnn8
 
 ## Environment Setup
 
-Pre-built cpu-capable docker image: registry.baidubce.com/paddlets/paddlets:0.2.0
+Pre-built cpu-capable docker image: 
+
+registry.baidubce.com/paddlets/paddlets:0.2.0
