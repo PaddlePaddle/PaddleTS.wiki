@@ -18,8 +18,11 @@ PaddleTS引入了时序概率预测和表征学习模型能力。同时，引入
 
 PaddleTS提供以下文档，帮助开发者[在GPU设备上运行时序模型](https://github.com/PaddlePaddle/PaddleTS/blob/0.2.0/docs/source/get_started/run_on_gpu.rst)。
 同时，PaddleTS也提供了预购建的GPU可用的docker镜像：
+
 registry.baidubce.com/paddlets/paddlets:0.2.0-gpu-paddle2.3.2-cuda11.2-cudnn8
 
 ## 环境构建
 
-PaddleTS提供了预购建的CPU可用的docker镜像: registry.baidubce.com/paddlets/paddlets:0.2.0
+PaddleTS提供了预购建的CPU可用的docker镜像: 
+
+registry.baidubce.com/paddlets/paddlets:0.2.0
