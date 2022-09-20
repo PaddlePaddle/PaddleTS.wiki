@@ -9,10 +9,13 @@
 
 ## 模型
 
-PaddleTS引入了时序概率预测和表征学习模型能力。同时，引入了DeepAR概率预测模型和TS2Vec时许表征学习模型。
+PaddleTS引入了时序概率预测和表征学习模型能力。
+同时，引入了3个全新模型：时序预测模型Informer、概率预测模型DeepAR，以及时序表征学习模型TS2Vec。
 
-- [DeepARModel](https://github.com/PaddlePaddle/PaddleTS/blob/0.2.0/paddlets/models/forecasting/dl/deepar.py)
+- [Informer](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/informer.py)
+- [DeepAR](https://github.com/PaddlePaddle/PaddleTS/blob/0.2.0/paddlets/models/forecasting/dl/deepar.py)
 - [TS2Vec](https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/dl/ts2vec.py)
+
 
 ## GPU支持
 
