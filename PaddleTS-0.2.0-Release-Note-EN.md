@@ -10,8 +10,9 @@
 ## Models
 
 Time series probability forecasting and representation learning are now availalbe in PaddleTS. 
-We have introduced 2 state-of-the-art deep learning models, DeepAR and TS2Vec, for time series probability forecasting and representation learning respectively.
+Meanwhile, PaddleTS has introduced 3 state-of-the-art deep learning models, Informer for time series forecasting, DeepAR for probability forecasting and TS2Vec for representation learning.
 
+- [Informer](https://github.com/PaddlePaddle/PaddleTS/blob/0.2.0/paddlets/models/forecasting/dl/informer.py)
 - [DeepAR](https://github.com/PaddlePaddle/PaddleTS/blob/0.2.0/paddlets/models/forecasting/dl/deepar.py)
 - [TS2Vec](https://github.com/PaddlePaddle/PaddleTS/blob/0.2.0/paddlets/models/representation/dl/ts2vec.py)
 
