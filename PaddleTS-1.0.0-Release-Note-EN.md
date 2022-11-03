@@ -10,8 +10,8 @@
 - Support [time series ensemble model](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble).
 - Representation models is now able to solve [time series forecasting tasks](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/representation/task/repr_forecasting.py).
 - [RNN][RNN Link] now supports categorical type features and static covariates. 
-- [TSdataset.load_from_dataframe](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py) now requires significant less time than before.
-- Support more [time series analyais][time series analysis Link].
+- [TSdataset.load_from_dataframe](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py#L846) now requires significant less time than before.
+- Add more [time series analyasis][time series analysis Link].
     
 
 ## New Models
