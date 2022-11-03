@@ -2,15 +2,15 @@
 
 ## New Features
 
-- Support [time series model for anomaly detection](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly).
+- Support [time series model for anomaly detection][anomaly Link].
   PaddleTS provides a collection of abilities such as anomaly detection metrics, visualization analysis, third-party library integration, etc.
   Meanwhile, PaddleTS involves a set of state-of-the-art models for anomaly detection, see below **New Models** list.
 - Support joint training by multiple time series datasets.
   Developers are now able to build time series models by using a list of time series datasets associated with related identifiers such as device ids.
-- Support [time series ensemble model](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble).
-- Representation models is now able to solve [time series forecasting tasks](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/representation/task/repr_forecasting.py).
+- Support [time series ensemble model][ensemble module Link].
+- Representation models is now able to solve [time series forecasting tasks][repr task Link].
 - [RNN][RNN Link] now supports categorical type features and static covariates. 
-- [TSdataset.load_from_dataframe](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py#L846) now requires significant less time than before.
+- [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] now requires significant less time than before.
 - More [time series analysis][analysis module Link].
     
 
@@ -52,16 +52,16 @@ Legend for changelogs:
 
 ### [paddlets.automl][automl module Link]
 
-- **API Change** [autots.AutoTS::fit()][autots.fit Link] now allows the *train_tsdataset* and.*valid_tsdataset* parameters to be either one TSDataset or a list of TSDataset instance(s) 
+- **API Change** [autots.AutoTS::fit()][autots.fit Link] now allows the *train_tsdataset* and *valid_tsdataset* parameters to be either one TSDataset or a list of TSDataset instance(s) 
   to support multiple time series joint training.
 
 ### [paddlets.datasets][datasets module Link]
 - **Optimization** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] is
   25% / 95% faster than previous releases, in the case if the time index of input data is / isn't standard format, respectively.
 - **API Change** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] and [TSDataset.load_from_csv][TSDataset.load_from_csv Link] now accept
-  new *group_id* paramter to support multiple time series joint training.
+  new *group_id* parameter to support multiple time series joint training.
 - **API Change** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] and [TSDataset.load_from_csv][TSDataset.load_from_csv Link] delete
-  the old *label_cols* paramter and add the new *label_col* parameter to limit that the TSDataset can only have one label column.
+  the old *label_cols* parameter and add the new *label_col* parameter to limit that the TSDataset can only have one label column.
 
 ### [paddlets.models][models module Link]
 - **Feature** PaddleTS introduces [AutoEncoder][AutoEncoder Link], [VAE][VAE Link], and [Anomaly Transformer][Anomaly Transformer Link] deep time series models for anomaly detection.
@@ -92,7 +92,7 @@ Legend for changelogs:
 
 ### [paddlets.utils][utils module Link]
 
-- **Feature** utils [plot_anom][plot_anom Link] supports plotting time series anomaly features and labels.
+- **Feature** [utils::plot_anom][plot_anom Link] supports plotting time series anomaly features and labels.
 
 [analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/analysis
 [Seasonality Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/analysis/time_do1.0.0.py#L24
@@ -104,7 +104,7 @@ Legend for changelogs:
 
 [datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets
 [TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py#L721
-[TSDataset.load_from_dataframe Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py#L793
+[TSDataset.load_from_dataframe Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py#L846
 
 [ensemble module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble
 [StackingEnsembleForecaster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble/stacking_ensemble_forecaster.py
@@ -117,6 +117,7 @@ Legend for changelogs:
 [F1 Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/metrics/metrics.py#L298
 
 [models module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models
+[anomaly Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly
 [RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/forecasting/dl/rnn.py
 [AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly/dl/autoencoder.py
 [VAE Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly/dl/vae.py
@@ -124,6 +125,7 @@ Legend for changelogs:
 [pyod Link]: https://github.com/yzhao062/pyod
 [models.ml_model_wrapper::make_ml_model Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/ml_model_wrapper.py#L79
 [paddle_base_impl Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/forecasting/dl/paddle_base_impl.py
+[repr task Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/representation/task/repr_forecasting.py
 
 [pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/pipeline
 [pipeline.Pipeline::fit() Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/pipeline/pipeline.py#L70
