@@ -8,7 +8,7 @@
 - 支持[时序集成学习][ensemble module Link]。
 - 时序表征模型现在可以用于[解决时序预测类型的任务][repr task Link]。
 - [RNN][RNN Link] 现在支持分类型特征和静态协变量。
-- [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] 函数进行了性能优化，加载数据时间相比之前版本有明显降低。
+- [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] 函数进行了性能优化，加载数据时间相比之前版本有明显降低。
 - 更多[时序分析算子][analysis module Link]。
     
 
@@ -53,10 +53,10 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 - **API Change** [autots.AutoTS::fit()][autots.fit Link] 现在允许输入的 *train_tsdataset* 和 *valid_tsdataset* 参数为单个TSDataset数据集或者多个TSDataset数据集组成的列表，用于支持基于多时序数据的组合训练。
 
 ### [paddlets.datasets][datasets module Link]
-- **Optimization** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] 对于输入数据的时间索引是标准格式、不是标准格式两种场景，数据加载速度分别提升了 25% 和 95%。
-- **API Change** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] 和 [TSDataset.load_from_csv][TSDataset.load_from_csv Link] 现在支持接受新的 
+- **Optimization** [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] 对于输入数据的时间索引是标准格式、不是标准格式两种场景，数据加载速度分别提升了 25% 和 95%。
+- **API Change** [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] 和 [TSDataset.load_from_csv()][TSDataset.load_from_csv Link] 现在支持接受新的 
   *group_id* 参数，用于支持基于多时序数据的组合训练。
-- **API Change** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] 和 [TSDataset.load_from_csv][TSDataset.load_from_csv Link] 删除了旧 *label_cols* 参数，并新增了 *label_col* 参数，
+- **API Change** [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] 和 [TSDataset.load_from_csv()][TSDataset.load_from_csv Link] 删除了旧 *label_cols* 参数，并新增了 *label_col* 参数，
   用于限制 TSDataset 数据集中最多允许有一列作为标签。
 
 ### [paddlets.models][models module Link]
@@ -87,7 +87,7 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 
 ### [paddlets.utils][utils module Link]
 
-- **Feature** [utils::plot_anom][plot_anom Link] 支持对时序异常检测特征及标签的画图功能。
+- **Feature** [utils::plot_anom()][plot_anom Link] 支持对时序异常检测特征及标签的画图功能。
 
 
 [analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis
