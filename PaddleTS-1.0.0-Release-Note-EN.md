@@ -16,7 +16,7 @@
 
 ## New Models
 
-Time series anomaly detection is now availalbe in PaddleTS, refers to the below list:
+Time series anomaly detection is now availalbe in PaddleTS, below are newly released models:
 
 - [AutoEncoder][AutoEncoder Link]
 - [VAE][VAE Link]
