@@ -87,7 +87,7 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 
 ### [paddlets.utils][utils module Link]
 
-- **Feature** [utils::plot_anom()][plot_anom Link] 支持对时序异常检测特征及标签的画图功能。
+- **Feature** [utils::plot_anoms()][plot_anoms Link] 支持对时序异常检测特征及标签的画图功能。
 
 
 [analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis
@@ -135,4 +135,4 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 [transform.time_feature Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/time_feature.py
 
 [utils module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils
-[plot_anom Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils/utils.py##L265
+[plot_anoms Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils/utils.py##L265
