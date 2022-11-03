@@ -3,8 +3,8 @@
 ## New Features
 
 - Support [time series model for anomaly detection](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly).
-  PaddleTS provides a collection of abilities such as anomaly detection metrics, visualization analysis, third-party machine learning outlier detect library integration
-  Also, PaddleTS involves a set of state-of-the-art models for anomaly detection, see below *New Models* list.
+  PaddleTS provides a collection of abilities such as anomaly detection metrics, visualization analysis, third-party library integration, etc.
+  Meanwhile, PaddleTS involves a set of state-of-the-art models for anomaly detection, see below *New Models* list.
 - Support joint training by multiple time series datasets.
   Developers are now able to build time series models by using a list of time series datasets associated with related identifiers such as device ids.
 - Support [time series ensemble model](https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble).
