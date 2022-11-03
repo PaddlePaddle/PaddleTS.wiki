@@ -23,7 +23,7 @@ Time series anomaly detection is now availalbe in PaddleTS, below are newly rele
 - [Anomaly Transformer][Anomaly Transformer Link]
 
 
-## Pre-built CPU/GPU Capable Docker Images for PaddleTS 1.0.0
+## CPU & GPU Capable Docker Images for PaddleTS 1.0.0
 
 - registry.baidubce.com/paddlets/paddlets:1.0.0
 - registry.baidubce.com/paddlets/paddlets:1.0.0-gpu-paddle2.3.0-cuda11.2-cudnn8
