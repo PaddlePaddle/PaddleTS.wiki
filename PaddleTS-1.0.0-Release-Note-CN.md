@@ -120,7 +120,7 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 [Anomaly Transformer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/anomaly_transformer.py
 [pyod Link]: https://github.com/yzhao062/pyod
 [models.ml_model_wrapper::make_ml_model Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/ml_model_wrapper.py#L881
-[paddle_base_impl Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/paddle_base_impl.py
+[paddle_base_impl.PaddleBaseImpl::fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/paddle_base_impl.py#L324
 [repr task Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/task/repr_forecasting.py
 
 [pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline
