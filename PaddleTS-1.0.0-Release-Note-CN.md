@@ -99,7 +99,7 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 [autots.fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl/autots.py#L179
 
 [datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets
-[TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L721
+[TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L769
 [TSDataset.load_from_dataframe Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L846
 
 [ensemble module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble
