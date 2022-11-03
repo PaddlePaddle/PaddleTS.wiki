@@ -91,7 +91,7 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 
 
 [analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis
-[Seasonality Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L24
+[Seasonality Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_domain.py#L24
 [ACF Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L225
 [Correlation Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L355
 
