@@ -90,49 +90,49 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 - **Feature** [utils::plot_anom][plot_anom Link] 支持对时序异常检测特征及标签的画图功能。
 
 
-[analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/analysis
-[Seasonality Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/analysis/time_do1.0.0.py#L24
-[ACF Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/analysis/time_do1.0.0.py#L225
-[Correlation Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/analysis/time_do1.0.0.py#L355
+[analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis
+[Seasonality Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L24
+[ACF Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L225
+[Correlation Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L355
 
-[automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/automl
-[autots.fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/automl/autots.py#L179
+[automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl
+[autots.fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl/autots.py#L179
 
-[datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets
-[TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py#L721
-[TSDataset.load_from_dataframe Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/datasets/tsdataset.py#L846
+[datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets
+[TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L721
+[TSDataset.load_from_dataframe Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L846
 
-[ensemble module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble
-[StackingEnsembleForecaster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble/stacking_ensemble_forecaster.py
-[WeightingEnsembleForecaster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/ensemble/weighting_ensemble_forecaster.py
+[ensemble module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble
+[StackingEnsembleForecaster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/stacking_ensemble_forecaster.py
+[WeightingEnsembleForecaster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/weighting_ensemble_forecaster.py
 
-[metrics module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/metrics
-[ACC Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/metrics/metrics.py#L193
-[Precision Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/metrics/metrics.py#L228
-[Recall Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/metrics/metrics.py#L263
-[F1 Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/metrics/metrics.py#L298
+[metrics module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics
+[ACC Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics/metrics.py#L193
+[Precision Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics/metrics.py#L228
+[Recall Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics/metrics.py#L263
+[F1 Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics/metrics.py#L298
 
-[models module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models
-[anomaly Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly
-[RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/forecasting/dl/rnn.py
-[AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly/dl/autoencoder.py
-[VAE Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly/dl/vae.py
-[Anomaly Transformer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/anomaly/dl/transformer.py
+[models module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models
+[anomaly Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly
+[RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/rnn.py
+[AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/autoencoder.py
+[VAE Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/vae.py
+[Anomaly Transformer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/transformer.py
 [pyod Link]: https://github.com/yzhao062/pyod
-[models.ml_model_wrapper::make_ml_model Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/ml_model_wrapper.py#L79
-[paddle_base_impl Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/forecasting/dl/paddle_base_impl.py
-[repr task Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/models/representation/task/repr_forecasting.py
+[models.ml_model_wrapper::make_ml_model Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/ml_model_wrapper.py#L79
+[paddle_base_impl Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/paddle_base_impl.py
+[repr task Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/task/repr_forecasting.py
 
-[pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/pipeline
-[pipeline.Pipeline::fit() Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/pipeline/pipeline.py#L70
+[pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline
+[pipeline.Pipeline::fit() Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline/pipeline.py#L70
 
-[transform module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/transform
-[transform.difference Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/transform/difference.py
-[transform.fill Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/transform/fill.py
-[transform.ksigma Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/transform/ksigma.py
-[transform.lag Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/transform/lag.py
-[transform.statistical Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/transform/statistical.py
-[transform.time_feature Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/transform/time_feature.py
+[transform module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform
+[transform.difference Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/difference.py
+[transform.fill Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/fill.py
+[transform.ksigma Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/ksigma.py
+[transform.lag Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/lag.py
+[transform.statistical Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/statistical.py
+[transform.time_feature Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/time_feature.py
 
-[utils module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/utils
-[plot_anom Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.0/paddlets/utils/utils.py##L265
+[utils module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils
+[plot_anom Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils/utils.py##L265
