@@ -65,7 +65,7 @@ PaddleTS 目前已支持时序异常检测，下方列表是新引入的时序�
 - [RNN][RNN Link] 现在支持基于分类型特征建模。同时，它也支持使用静态协变量作为特征。
 - **API Change** [make_ml_model][models.ml_model_wrapper::make_ml_model Link] 模块的目录从 *models.forecasting.ml.ml_model_wrapper::make_ml_model* 更新为 
   *models.ml_model_wrapper::make_ml_model*。
-- **API Change** [paddle_base_impl.PaddleBaseModelImpl::fit()][paddle_base_impl Link] 现在允许输入的 *train_tsdataset* 和 *valid_tsdataset* 参数为单个TSDataset数据集或者多个TSDataset数据集组成的列表，用于支持基于多时序数据的组合训练。
+- **API Change** [paddle_base_impl.PaddleBaseModelImpl::fit()][paddle_base_impl.PaddleBaseImpl::fit Link] 现在允许输入的 *train_tsdataset* 和 *valid_tsdataset* 参数为单个TSDataset数据集或者多个TSDataset数据集组成的列表，用于支持基于多时序数据的组合训练。
 
 ### [paddlets.ensemble][ensemble module Link]
 
