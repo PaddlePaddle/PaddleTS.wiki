@@ -10,7 +10,7 @@
 - Support [time series ensemble model][ensemble module Link].
 - Representation models is now able to solve [time series forecasting tasks][repr task Link].
 - [RNN][RNN Link] now supports categorical type features and static covariates. 
-- [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] now requires significant less time than before.
+- [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] now requires significant less time than before.
 - More [time series analysis][analysis module Link].
     
 
@@ -56,11 +56,11 @@ Legend for changelogs:
   to support multiple time series joint training.
 
 ### [paddlets.datasets][datasets module Link]
-- **Optimization** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] is
+- **Optimization** [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] is
   25% / 95% faster than previous releases, in the case if the time index of input data is / isn't standard format, respectively.
-- **API Change** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] and [TSDataset.load_from_csv][TSDataset.load_from_csv Link] now accept
+- **API Change** [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] and [TSDataset.load_from_csv()][TSDataset.load_from_csv Link] now accept
   new *group_id* parameter to support multiple time series joint training.
-- **API Change** [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] and [TSDataset.load_from_csv][TSDataset.load_from_csv Link] delete
+- **API Change** [TSDataset.load_from_dataframe()][TSDataset.load_from_dataframe Link] and [TSDataset.load_from_csv()][TSDataset.load_from_csv Link] delete
   the old *label_cols* parameter and add the new *label_col* parameter to limit that the TSDataset can only have one label column.
 
 ### [paddlets.models][models module Link]
@@ -68,7 +68,7 @@ Legend for changelogs:
 - **Feature** Third-party model integration module [make_ml_model][models.ml_model_wrapper::make_ml_model Link] now supports building anomaly detection models based on third-party library [pyod][pyod Link].
 - **Feature** [RNN][RNN Link] now supports categorical type features. It also supports using static covariates as features.
 - **API Change** [make_ml_model][models.ml_model_wrapper::make_ml_model Link] module changed from *models.forecasting.ml.ml_model_wrapper::make_ml_model* to *models.ml_model_wrapper::make_ml_model*.
-- **API Change** [paddle_base_impl.PaddleBaseModelImpl::fit()][paddle_base_impl Link] now allows the *train_tsdataset* and *valid_tsdataset* parameters to be either one TSDataset or a list of TSDataset instance(s) 
+- **API Change** [paddle_base_impl.PaddleBaseModelImpl::fit()][paddle_base_impl.PaddleBaseImpl::fit Link] now allows the *train_tsdataset* and *valid_tsdataset* parameters to be either one TSDataset or a list of TSDataset instance(s) 
   to support multiple time series joint training.
 
 ### [paddlets.ensemble][ensemble module Link]
@@ -92,18 +92,19 @@ Legend for changelogs:
 
 ### [paddlets.utils][utils module Link]
 
-- **Feature** [utils::plot_anom][plot_anom Link] supports plotting time series anomaly features and labels.
+- **Feature** [utils::plot_anoms()][plot_anoms Link] supports plotting time series anomaly features and labels.
+
 
 [analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis
-[Seasonality Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L24
-[ACF Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L225
-[Correlation Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_do1.0.0.py#L355
+[Seasonality Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_domain.py#L24
+[ACF Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_domain.py#L225
+[Correlation Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/analysis/time_domain.py#L355
 
 [automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl
 [autots.fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl/autots.py#L179
 
 [datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets
-[TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L721
+[TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L769
 [TSDataset.load_from_dataframe Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets/tsdataset.py#L846
 
 [ensemble module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble
@@ -121,10 +122,10 @@ Legend for changelogs:
 [RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/rnn.py
 [AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/autoencoder.py
 [VAE Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/vae.py
-[Anomaly Transformer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/transformer.py
+[Anomaly Transformer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/anomaly_transformer.py
 [pyod Link]: https://github.com/yzhao062/pyod
-[models.ml_model_wrapper::make_ml_model Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/ml_model_wrapper.py#L79
-[paddle_base_impl Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/paddle_base_impl.py
+[models.ml_model_wrapper::make_ml_model Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/ml_model_wrapper.py#L881
+[paddle_base_impl.PaddleBaseImpl::fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/paddle_base_impl.py#L324
 [repr task Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/task/repr_forecasting.py
 
 [pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline
@@ -139,4 +140,4 @@ Legend for changelogs:
 [transform.time_feature Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform/time_feature.py
 
 [utils module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils
-[plot_anom Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils/utils.py##L265
+[plot_anoms Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils/utils.py##L265
