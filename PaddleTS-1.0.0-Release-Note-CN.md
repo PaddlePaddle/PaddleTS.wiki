@@ -9,7 +9,7 @@
 - 时序表征模型现在可以用于[解决时序预测类型的任务][repr task Link]。
 - [RNN][RNN Link] 现在支持分类型特征和静态协变量。
 - [TSDataset.load_from_dataframe][TSDataset.load_from_dataframe Link] 函数进行了性能优化，加载数据时间相比之前版本有明显降低。
-- 更多 [time series analysis][analysis module Link]。
+- 更多[时序分析算子][analysis module Link]。
     
 
 ## 新增模型
