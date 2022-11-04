@@ -1,1 +1,1 @@
-与前一个发布 [Release 1.0.0]() 相比，没有更新。此次小版本的更新目的是与pypi的PaddleTS最新发布[release 1.0.1](https://pypi.org/project/paddlets)保持一致。
+此次小版本的更新目的是与pypi的PaddleTS最新[release 1.0.1](https://pypi.org/project/paddlets)保持一致，因此与前一个发布 [Release 1.0.0](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.0-Release-Note-CN) 相比没有功能更新。
