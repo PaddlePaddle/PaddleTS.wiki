@@ -1,1 +1,1 @@
-No difference with previous [Release 1.0.0](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.0-Release-Note-EN).
+This release is for syncing with [pypi latest release for PaddleTS](https://pypi.org/project/paddlets), thus no feature/API updates with previous [Release 1.0.0](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.0-Release-Note-EN).
