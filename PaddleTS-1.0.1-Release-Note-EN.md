@@ -1,0 +1,1 @@
+No difference with previous [Release 1.0.0](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.0-Release-Note-EN).

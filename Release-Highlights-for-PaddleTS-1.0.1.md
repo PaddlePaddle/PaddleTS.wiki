@@ -1,1 +1,0 @@
-No difference with previous Release 1.0.0.
