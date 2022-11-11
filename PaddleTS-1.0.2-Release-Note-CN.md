@@ -41,7 +41,7 @@ PaddleTS 新增以下时序表征模型
 
 - **Feature** PaddleTS 新引入了深度时序表征模型 [Contrastive Learning of Disentangled Seasonal-trend Representations(CoST)][CoST Link]。
 - **API Change** [models.forecasting.dl.nbeats.NBEATSModel][NBEATS Link] 将参数 *num_blocks* 的可接收类型从旧的 *int* 优化为新的 *Union[int, List[int]]* 以支持更通用的场景。
-  感谢 [2Bear][https://github.com/2Bear] 在 [#245][https://github.com/PaddlePaddle/PaddleTS/pull/245] 贡献的代码。
+  感谢 [2Bear](https://github.com/2Bear) 在 [#245](https://github.com/PaddlePaddle/PaddleTS/pull/245) 贡献的代码。
 - **Feature** PaddleTS 支持使用新引入的 [CoST][CoST Link] 时序表征模型解决[时序预测任务][repr task Link]。
 
 ### [paddlets.metrics][metrics module Link]
