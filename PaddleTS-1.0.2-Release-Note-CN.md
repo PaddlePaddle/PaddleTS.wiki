@@ -55,6 +55,7 @@ PaddleTS 新增以下时序表征模型
 
 [automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/automl
 [autots.fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/automl/autots.py#L179
+[automl.search_space_configer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/automl/search_space_configer.py#L348
 
 [datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/datasets
 [TSDataset.load_from_csv Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/datasets/tsdataset.py#L769
@@ -69,6 +70,7 @@ PaddleTS 新增以下时序表征模型
 [Precision Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/metrics/metrics.py#L228
 [Recall Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/metrics/metrics.py#L263
 [F1 Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/metrics/metrics.py#L298
+[metrics base Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/metrics/base.py
 
 [models module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models
 [anomaly Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models/anomaly
@@ -80,6 +82,9 @@ PaddleTS 新增以下时序表征模型
 [models.ml_model_wrapper::make_ml_model Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models/ml_model_wrapper.py#L881
 [paddle_base_impl.PaddleBaseImpl::fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models/forecasting/dl/paddle_base_impl.py#L324
 [repr task Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models/representation/task/repr_forecasting.py
+[CoST Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models/representation/dl/cost.py
+[NBEATS Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models/forecasting/dl/nbeats.py#L505
+[TCN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/models/forecasting/dl/tcn.py
 
 [pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/pipeline
 [pipeline.Pipeline::fit() Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/pipeline/pipeline.py#L70
