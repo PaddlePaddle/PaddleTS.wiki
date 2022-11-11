@@ -12,7 +12,7 @@ PaddleTS releases new time series representation model(s):
 - registry.baidubce.com/paddlets/paddlets:1.0.2
 - registry.baidubce.com/paddlets/paddlets:1.0.2-gpu-cuda11.2-cudnn8
 
-Docker `latest` tag will now pointing to 1.0.2 release.
+Pulling docker `latest` tag will get 1.0.2 release now.
 - registry.baidubce.com/paddlets/paddlets:latest
 - registry.baidubce.com/paddlets/paddlets:latest-gpu-cuda11.2-cudnn8
 
