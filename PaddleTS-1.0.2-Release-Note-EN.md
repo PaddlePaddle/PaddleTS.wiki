@@ -34,8 +34,8 @@ Legend for changelogs:
 
 ### [paddlets.automl][automl module Link]
 
-- **API Change** [autots.AutoTS::fit()][autots.fit Link] removes old *n_trails* paramter and replace it with new *n_trials* parameter.
-- **Optimization** [automl.search_space_configer][automl.search_space_configer Link] optimzes default search space for [TCN][TCN Link] deep time series forecasting model.
+- **API Change** [autots.AutoTS::fit()][autots.fit Link] removes old *n_trails* parameter and replace it with new *n_trials* parameter.
+- **Optimization** [automl.search_space_configer][automl.search_space_configer Link] optimizes default search space for [TCN][TCN Link] deep time series forecasting model.
 
 ### [paddlets.models][models module Link]
 - **Feature** PaddleTS introduces [Contrastive Learning of Disentangled Seasonal-trend Representations(CoST)][CoST Link] deep time series representation model.
@@ -44,7 +44,7 @@ Legend for changelogs:
 
 ### [paddlets.metrics][metrics module Link]
 
-- **Fix** [metrics][metrics base Link] now works more steadily. [#240](https://github.com/PaddlePaddle/PaddleTS/pull/240) by [YaoShuai](https://github.com/a10210532).
+- **Fix** Some internal issue for [metrics][metrics base Link] is now fixed. [#240](https://github.com/PaddlePaddle/PaddleTS/pull/240) by [YaoShuai](https://github.com/a10210532).
 
 
 [analysis module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/analysis
