@@ -40,6 +40,7 @@ Legend for changelogs:
 ### [paddlets.models][models module Link]
 - **Feature** PaddleTS introduces [Contrastive Learning of Disentangled Seasonal-trend Representations(CoST)][CoST Link] deep time series representation model.
 - **API Change** [models.forecasting.dl.nbeats.NBEATSModel][NBEATS Link] replace *num_blocks* parameter type from old *int* with new *Union[int, List[int]]* to support more general use case.
+  Thanks [2Bear][https://github.com/2Bear] for the contribution at [#245][https://github.com/PaddlePaddle/PaddleTS/pull/245].
 - **Feature** PaddleTS now supports using newly released representation model [CoST][CoST Link] to solve [time series forecasting task][repr task Link].
 
 ### [paddlets.metrics][metrics module Link]
