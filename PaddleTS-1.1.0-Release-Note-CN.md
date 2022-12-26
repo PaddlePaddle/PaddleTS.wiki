@@ -5,7 +5,6 @@
 PaddleTS 在此次发布中引入了以下几个时序深度模型，支持时序异常检测、分类以及异常检测。
 
 - [UnSupervised Anomaly Detection (USAD) 时序异常检测模型][USAD Link]
-- TODO Inception Time 是否发布待定.
 - [Convolutional Neural Network (CNN) 时序分类模型][CNN Link]
 - [Sample Convolution and Interaction Network (SCINet) 时序预测模型][SCINet Link]
 - [Temporal Fusion Transformer (TFT) 时序预测模型][TFT Link]
@@ -14,7 +13,7 @@ PaddleTS 在此次发布中引入了以下几个时序深度模型，支持时�
 ## 支持CPU / GPU 的 Docker 镜像已就绪
 
 - registry.baidubce.com/paddlets/paddlets:1.1.0
-- registry.baidubce.com/paddlets/paddlets:1.1。0-gpu-cuda11.2-cudnn8
+- registry.baidubce.com/paddlets/paddlets:1.1.0-gpu-cuda11.2-cudnn8
 
 现在拉取 `latest` 标签会获取 1.1.0 版本的 PaddleTS 镜像。
 - registry.baidubce.com/paddlets/paddlets:latest
@@ -38,7 +37,7 @@ PaddleTS 在此次发布中引入了以下几个时序深度模型，支持时�
 
 ### [paddlets.automl][automl module Link]
 - **Feature** [search_space_configer.SearchSpaceConfiger::paddlets_default_search_space][search_space_configer.paddlets_default_search_space Link]现在支持基于
-   [Informer][Informer Link]与[DeepAR][DeepAR Link]模型进行超参寻优。
+  [Informer][Informer Link]与[DeepAR][DeepAR Link]模型进行超参寻优。
 - **Feature** [autots.AutoTS::fit][autots.fit Link]新增 *max_concurrent_trials* 参数，支持用户自定义并发度, 该参数默认值为1。
 
 
@@ -69,7 +68,7 @@ PaddleTS 在此次发布中引入了以下几个时序深度模型，支持时�
 - **Feature** 现在所有的[时序异常检测深度模型][anomaly dl models Link]新增 *pred_adjust* 与 *pred_adjust_fn* 2个参数，支持模型根据实际标签调整预测结果。
 - **Feature** [AutoEncoder 时序异常检测模型][AutoEncoder Link]构造函数新增 *embedding_size* 与 *pooling* 2个参数，支持分类型特征。
 - **Optimization** 我们对[样本构建逻辑][adapter Link]做了一些内部优化，以统一时序模型的样本构建逻辑。
-- **Optimization** 我们对[models.utils::check_tsdataset][models.check_tsdataset Link]函数，以及[RNN][RNNs Link]、[AutoEncoder][AutoEncoder Link]2个时序模型做了一些内部优化，使其工作更稳定。
+- **Optimization** 我们对[models.utils::check_tsdataset][models.check_tsdataset Link]函数，以及[RNN][RNN Link]、[AutoEncoder][AutoEncoder Link]2个时序模型做了一些内部优化，使其工作更稳定。
 - **API Change** [models.anomaly.dl.utils::smooth_l1_loss_vae][smooth_l1_loss_vae Link]移除了 *y_true* 参数。
 
 
@@ -115,6 +114,7 @@ PaddleTS 在此次发布中引入了以下几个时序深度模型，支持时�
 [ensemble.repr_classifier Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/representation/task/repr_classifier.py
 [USAD Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/usad.py
 [CNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/usad.py
+[RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/rnn.py
 [SCINet Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/scinet.py
 [TFT Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/tft.py
 [Informer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/informer.py
