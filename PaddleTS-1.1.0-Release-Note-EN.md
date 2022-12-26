@@ -42,7 +42,7 @@ Legend for changelogs:
 
 
 ### [paddlets.ensemble][ensemble module Link]
-- **Feature** Ensemble now supports Representation based time series [cluster][ensemble.repr_cluster Link] and [classification][ensemble.repr_classifier Link].
+- **Feature** Ensemble now supports representation-based time series [cluster][ensemble.repr_cluster Link] and [classification][ensemble.repr_classifier Link].
 - **Feature** [weighting_ensemble.WeightingEnsembleAnomaly][ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link] now supports anomaly detection.
 - **API Change** Ensemble removes old ensemble.ensemble_forecaster_base.py, 
   ensemble.stacking_ensemble_forecaster.py and 
