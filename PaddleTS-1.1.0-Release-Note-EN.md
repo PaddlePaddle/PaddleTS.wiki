@@ -62,7 +62,7 @@ Legend for changelogs:
 - **Feature** PaddleTS now supports [time series classification][models.classify Link].
 - **Feature** PaddleTS introduces 4 deep time series models. 
   [USAD][USAD Link] for anomaly detection, [CNN][CNN Link] for classification, 
-  [SCINet][SCINet Link] and [TFT][TFT Link] for forecasting, respectively.
+  [SCINet][SCINet Link] and [TFT][TFT Link] for forecasting.
 - **Feature** All [Anomaly Detection DL Models][anomaly dl models Link] now support adjusting predict results according to ground truth label 
   by adding *pred_adjust* and *pred_adjust_fn* parameters, defaults to False and None, respectively.
 - **Feature** [AutoEncoder Anomaly Detection Model][AutoEncoder Link] now supports categorical features by adding *embedding_size* and *pooling* parameters in construct method. 
