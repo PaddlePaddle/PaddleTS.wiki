@@ -68,7 +68,7 @@ Legend for changelogs:
 - **Feature** [AutoEncoder Anomaly Detection Model][AutoEncoder Link] now supports categorical features by adding *embedding_size* and *pooling* parameters in construct method. 
 - **Optimization** We made internal optimization regarding [sample building][adapter Link] to unify sample building logic.
 - **Optimization** We made internal optimization regarding [models.utils::check_tsdataset][models.check_tsdataset Link] and 
-  time series models [RNN][RNNs Link], [AutoEncoder][AutoEncoder Link], now they work more stable.
+  time series models [RNN][RNN Link], [AutoEncoder][AutoEncoder Link], now they work more stable.
 - **API Change** [models.anomaly.dl.utils::smooth_l1_loss_vae][smooth_l1_loss_vae Link] removes *y_true* parameter.
 
 
