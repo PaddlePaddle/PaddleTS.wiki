@@ -114,6 +114,7 @@ Legend for changelogs:
 [ensemble.repr_classifier Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/representation/task/repr_classifier.py
 [USAD Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/usad.py
 [CNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/usad.py
+[RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/rnn.py
 [SCINet Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/scinet.py
 [TFT Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/tft.py
 [Informer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/informer.py
