@@ -2,7 +2,7 @@
 
 ## New Models
 
-PaddleTS releases below new models for time series classification, anomaly detection, and forecasting:
+PaddleTS releases the following new models for time series classification, anomaly detection, and forecasting:
 
 - [USAD(UnSupervised Anomaly Detection)][USAD Link]
 - [MTAD-GAT(Multivariate Time-series Anomaly Detection via Graph Attention Network)][mtad_gat Link]
