@@ -1,3 +1,7 @@
+## release/1.0.2
+- [1.0.2 EN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.2-Release-Note-EN)
+- [1.0.2 CN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.2-Release-Note-CN)
+
 ## release/1.0.1
 - [1.0.1 EN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.1-Release-Note-EN)
 - [1.0.1 CN](https://github.com/PaddlePaddle/PaddleTS/wiki/PaddleTS-1.0.1-Release-Note-CN)
