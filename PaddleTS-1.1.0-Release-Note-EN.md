@@ -146,4 +146,4 @@ Legend for changelogs:
 
 
 [Paddle Inference Link]: https://www.paddlepaddle.org.cn/paddle/paddleinference
-[paddle inference docs Link]: https://paddlets.readthedocs.io/en/main/source/modules/models/paddle_inference.html
+[paddle inference docs Link]: https://paddlets.readthedocs.io/en/latest/source/modules/models/paddle_inference.html
