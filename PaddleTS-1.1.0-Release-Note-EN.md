@@ -68,7 +68,7 @@ Legend for changelogs:
 - **Feature** [AutoEncoder][AutoEncoder Link], [VAE][VAE Link], [AnomalyTransformer][AnomalyTransformer Link], [MTAD-GAT][mtad_gat Link] 
   anomaly detection models now support adjusting predict results according to ground truth label 
   by adding *pred_adjust* and *pred_adjust_fn* parameters in construct method.
-- **Feature** [AutoEncoder Anomaly Detection Model][AutoEncoder Link] now supports categorical features by adding *embedding_size* and *pooling* parameters in construct method.
+- **Feature** [AutoEncoder][AutoEncoder Link] anomaly detection model now supports categorical features by adding *embedding_size* and *pooling* parameters in construct method.
 - **Optimization** We made internal optimization regarding [sample building][adapter Link] to unify sample building logic.
 - **Optimization** We made internal optimization regarding [models.utils::check_tsdataset][models.check_tsdataset Link] and 
   time series models [RNN][RNN Link], [AutoEncoder][AutoEncoder Link], now they work more stable.
