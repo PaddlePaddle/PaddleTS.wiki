@@ -116,11 +116,13 @@ Legend for changelogs:
 [adapter Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/data_adapter.py
 [models.check_tsdataset Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/utils.py#L46
 [smooth_l1_loss_vae Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/utils.py#L258
-[AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/autoencoder.py
 [ensemble.repr_cluster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/task/repr_cluster.py
 [ensemble.repr_classifier Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/task/repr_classifier.py
-[USAD Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/usad.py
+[AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/autoencoder.py
+[AnomalyTransformer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/anomaly_transformer.py
+[VAE Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/vae.py
 [mtad_gat Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/mtad_gat.py
+[USAD Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/usad.py
 [CNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/classify/dl/cnn.py
 [RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/rnn.py
 [SCINet Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/scinet.py
