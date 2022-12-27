@@ -83,9 +83,11 @@ Legend for changelogs:
 
 ### [paddlets.xai][xai module Link]
 - **Feature** PaddleTS now supports [model explanation][xai module Link]. More specifically,
-  [model-agnostic explanation][xai.shap_explainer Link] provides the ability of explaining how a prediction is generated.
-  [model-specific explanation][xai.ante_hoc Link] provides visualization of explainable results of time series models, 
-  in this release, model-specific explanation module uses newly-released [TFT][TFT Link] model to implement [ante_hoc.tft_exp][xai.tft_exp 
+  [model-agnostic explanation][xai.shap_explainer Link] provides a variety of **model independent** explanation frameworks, 
+  which can be used to explain any PaddleTS model or pipeline;
+  [model-specific explanation][xai.ante_hoc Link] is based on a special model design,
+  which can simultaneously output the prediction results and model explanation. 
+  In this release, model-specific explanation module uses newly-released [TFT][TFT Link] model to implement [ante_hoc.tft_exp][xai.tft_exp 
   Link].
 
 
