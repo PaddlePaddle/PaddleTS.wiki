@@ -37,24 +37,24 @@ PaddleTS 在此次发布中新增引入以下深度时序模型，支持时序�
 ## 更新日志
 
 ### [paddlets.automl][automl module Link]
-- **Feature** [search_space_configer.SearchSpaceConfiger::paddlets_default_search_space][search_space_configer.paddlets_default_search_space Link]新增支持[Informer][Informer Link]与[DeepAR][DeepAR Link]模型超参寻优。
-- **Feature** [autots.AutoTS::fit][autots.fit Link]新增 *max_concurrent_trials* 参数，支持用户自定义并发度, 该参数默认值为1。
+- **Feature** [search_space_configer.SearchSpaceConfiger::paddlets_default_search_space][search_space_configer.paddlets_default_search_space Link] 新增支持 [Informer][Informer Link] 与 [DeepAR][DeepAR Link] 模型超参寻优。
+- **Feature** [autots.AutoTS::fit][autots.fit Link] 新增 *max_concurrent_trials* 参数，支持用户自定义并发度, 该参数默认值为1。
 
 
 ### [paddlets.ensemble][ensemble module Link]
 - **Feature** Ensemble可以基于时序表征模型支持[聚类][ensemble.repr_cluster Link]与[分类][ensemble.repr_classifier Link]。
-- **Feature** [weighting_ensemble.WeightingEnsembleAnomaly][ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link]新增支持时序异常检测。
-- **API Change** Ensemble删除旧[ensemble.ensemble_forecaster_base.py][old ensemble_forecaster_base Link], 
-  [ensemble.stacking_ensemble_forecaster.py][old stacking_ensemble_forecaster Link]与 
-  [ensemble.weighting_ensemble_forecaster.py][old weighting_ensemble_forecaster Link]模块，并分别替换为新
+- **Feature** [weighting_ensemble.WeightingEnsembleAnomaly][ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link] 新增支持时序异常检测。
+- **API Change** Ensemble删除旧 [ensemble.ensemble_forecaster_base.py][old ensemble_forecaster_base Link], 
+  [ensemble.stacking_ensemble_forecaster.py][old stacking_ensemble_forecaster Link] 与 
+  [ensemble.weighting_ensemble_forecaster.py][old weighting_ensemble_forecaster Link] 模块，并分别替换为新
   [ensemble.base.py][ensemble.base Link], 
-  [ensemble.stacking_ensemble.py][ensemble.stacking_ensemble Link]与
-  [ensemble.weighting_ensemble.py][ensemble.weighting_ensemble Link]模块。
+  [ensemble.stacking_ensemble.py][ensemble.stacking_ensemble Link] 与
+  [ensemble.weighting_ensemble.py][ensemble.weighting_ensemble Link] 模块。
 
 
 ### [paddlets.metrics][metrics module Link]
-- **Optimization** 对[metrics.base.Metric][metrics.base.Metric Link]做了一些内部优化，使其工作更稳定。
-- **API Change** [metric.metric.MetricContainer][MetricContainer Link]构造函数移除旧 *metric_names* 参数, 并替换为新 *metrics* 参数。
+- **Optimization** 对 [metrics.base.Metric][metrics.base.Metric Link] 做了一些内部优化，使其工作更稳定。
+- **API Change** [metric.metric.MetricContainer][MetricContainer Link] 构造函数移除旧 *metric_names* 参数, 并替换为新 *metrics* 参数。
 
 
 ### [paddlets.models][models module Link]
@@ -62,25 +62,25 @@ PaddleTS 在此次发布中新增引入以下深度时序模型，支持时序�
 - **Feature** PaddleTS新增支持[时序分类][models.classify Link]。
 - **Feature** PaddleTS新增引入5个时序深度模型：
   [MTAD-GAT][mtad_gat Link] 与 [USAD][USAD Link] 时序异常检测模型, 
-  [CNN][CNN Link]时序分类模型，以及
-  [SCINet][SCINet Link]与[TFT][TFT Link]时序预测模型。
+  [CNN][CNN Link] 时序分类模型以及
+  [SCINet][SCINet Link] 与 [TFT][TFT Link] 时序预测模型。
 - **Feature** [AutoEncoder][AutoEncoder Link], [VAE][VAE Link], [AnomalyTransformer][AnomalyTransformer Link],
-  [MTAD-GAT][mtad_gat Link]以及[USAD][USAD Link]时序异常检测模型通过新增 *pred_adjust* 与 *pred_adjust_fn* 2个参数，支持模型根据实际标签调整预测结果。
-- **Feature** [AutoEncoder][AutoEncoder Link]时序异常检测模型通过在构造函数新增 *embedding_size* 与 *pooling* 2个参数，支持分类型特征。
+  [MTAD-GAT][mtad_gat Link] 以及 [USAD][USAD Link] 时序异常检测模型通过新增 *pred_adjust* 与 *pred_adjust_fn* 2个参数，支持模型根据实际标签调整预测结果。
+- **Feature** [AutoEncoder][AutoEncoder Link] 时序异常检测模型通过在构造函数新增 *embedding_size* 与 *pooling* 2个参数，支持分类型特征。
 - **Optimization** 对[时序样本构建逻辑][adapter Link]做了一些内部优化，以统一时序模型的样本构建逻辑。
-- **Optimization** 对[models.utils::check_tsdataset][models.check_tsdataset Link]函数，以及[RNN][RNN Link]、[AutoEncoder][AutoEncoder Link]2个时序模型做了一些内部优化，使其工作更稳定。
-- **API Change** [models.anomaly.dl.utils::smooth_l1_loss_vae][smooth_l1_loss_vae Link]移除了 *y_true* 参数。
+- **Optimization** 对 [models.utils::check_tsdataset][models.check_tsdataset Link] 函数，以及时序模型 [RNN][RNN Link]、[AutoEncoder][AutoEncoder Link] 做了一些内部优化，使其工作更稳定。
+- **API Change** [models.anomaly.dl.utils::smooth_l1_loss_vae][smooth_l1_loss_vae Link] 移除了 *y_true* 参数。
 
 
 ### [paddlets.pipeline][pipeline module Link]
-- **Optimization** 对[pipeline.Pipeline::recursive_predict][pipeline recursive_predict Link]与 
-  [pipeline.Pipeline::recursive_predict_proba][pipeline recursive_predict_proba Link]做了一些内部优化, 使其工作更稳定。
+- **Optimization** 对 [pipeline.Pipeline::recursive_predict][pipeline recursive_predict Link] 与 
+  [pipeline.Pipeline::recursive_predict_proba][pipeline recursive_predict_proba Link] 做了一些内部优化, 使其工作更稳定。
 
 
 ### [paddlets.xai][xai module Link]
 - **Feature** PaddleTS新增[模型可解释性][xai module Link]能力，它能够解释时序模型的预测结果，包含post hoc方法和ante hoc方法。其中
-  [post hoc][xai.shap_explainer Link]方法提供了多种“与模型无关”的解释性框架，能够用于解释任何PaddleTS模型或Pipeline。
-  [ante hoc][xai.ante_hoc Link]方法基于特殊的模型设计，能够同时输出预测结果和模型解释性。
+  [post hoc][xai.shap_explainer Link] 方法提供了多种“与模型无关”的解释性框架，能够用于解释任何PaddleTS模型或Pipeline。
+  [ante hoc][xai.ante_hoc Link] 方法基于特殊的模型设计，能够同时输出预测结果和模型解释性。
 
 
 [automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl
