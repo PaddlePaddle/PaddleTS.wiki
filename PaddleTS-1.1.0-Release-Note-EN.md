@@ -4,10 +4,11 @@
 
 PaddleTS releases below new models for time series classification, anomaly detection, and forecasting:
 
-- [UnSupervised Anomaly Detection (USAD)][USAD Link]
-- [Convolutional Neural Network (CNN) for time series classification][CNN Link]
-- [Sample Convolution and Interaction Network (SCINet) for time series forecasting][SCINet Link]
-- [Temporal Fusion Transformer (TFT) for time series forecasting][TFT Link]
+- [USAD(UnSupervised Anomaly Detection)][USAD Link]
+- [MTAD-GAT(Multivariate Time-series Anomaly Detection via Graph Attention Network)][mtad_gat Link]
+- [CNN(Convolutional Neural Network)][CNN Link]
+- [SCINet(Sample Convolution and Interaction Network)][SCINet Link]
+- [TFT(Temporal Fusion Transformer)][TFT Link]
 
 
 ## CPU & GPU Capable Docker Images for PaddleTS
