@@ -58,10 +58,10 @@ PaddleTS 在此次发布中新增引入以下深度时序模型，支持时序�
 
 
 ### [paddlets.models][models module Link]
-- **Feature** 新发布[Paddle Inference][Paddle Inference Link]支持，已适配时序预测与时序异常检测。浏览[PaddleTS文档][paddle inference docs Link]获取更多细节。
+- **Feature** 新发布 [Paddle Inference][Paddle Inference Link] 支持，已适配时序预测与时序异常检测。浏览[PaddleTS文档][paddle inference docs Link]获取更多细节。
 - **Feature** PaddleTS新增支持[时序分类][models.classify Link]。
 - **Feature** PaddleTS新增引入5个时序深度模型：
-  [MTAD-GAT][mtad_gat Link]与[USAD][USAD Link]时序异常检测模型, 
+  [MTAD-GAT][mtad_gat Link] 与 [USAD][USAD Link] 时序异常检测模型, 
   [CNN][CNN Link]时序分类模型，以及
   [SCINet][SCINet Link]与[TFT][TFT Link]时序预测模型。
 - **Feature** [AutoEncoder][AutoEncoder Link], [VAE][VAE Link], [AnomalyTransformer][AnomalyTransformer Link],
