@@ -65,7 +65,8 @@ Legend for changelogs:
   [USAD][USAD Link] and [MTAD-GAT][mtad_gat Link] for time series anomaly detection,
   [CNN][CNN Link] for time series classification, 
   [SCINet][SCINet Link] and [TFT][TFT Link] for time series forecasting.
-- **Feature** [AutoEncoder][AutoEncoder Link], [VAE][VAE Link], [AnomalyTransformer][AnomalyTransformer Link], [MTAD-GAT][mtad_gat Link] 
+- **Feature** [AutoEncoder][AutoEncoder Link], [VAE][VAE Link], [AnomalyTransformer][AnomalyTransformer Link],
+  [MTAD-GAT][mtad_gat Link] and [USAD][USAD Link]
   anomaly detection models now support adjusting predict results according to ground truth label 
   by adding *pred_adjust* and *pred_adjust_fn* parameters in construct method.
 - **Feature** [AutoEncoder][AutoEncoder Link] anomaly detection model now supports categorical features by adding *embedding_size* and *pooling* parameters in construct method.
