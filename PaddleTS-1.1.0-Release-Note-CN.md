@@ -37,8 +37,7 @@ PaddleTS 在此次发布中新增引入以下深度时序模型，支持时序�
 ## 更新日志
 
 ### [paddlets.automl][automl module Link]
-- **Feature** [search_space_configer.SearchSpaceConfiger::paddlets_default_search_space][search_space_configer.paddlets_default_search_space Link]现在支持基于
-  [Informer][Informer Link]与[DeepAR][DeepAR Link]模型进行超参寻优。
+- **Feature** [search_space_configer.SearchSpaceConfiger::paddlets_default_search_space][search_space_configer.paddlets_default_search_space Link]新增支持[Informer][Informer Link]与[DeepAR][DeepAR Link]模型超参寻优。
 - **Feature** [autots.AutoTS::fit][autots.fit Link]新增 *max_concurrent_trials* 参数，支持用户自定义并发度, 该参数默认值为1。
 
 
@@ -59,7 +58,7 @@ PaddleTS 在此次发布中新增引入以下深度时序模型，支持时序�
 
 
 ### [paddlets.models][models module Link]
-- **Feature** [Paddle Inference][Paddle Inference Link] 目前支持PaddleTS时序预测与时序异常检测。可以通过浏览[PaddleTS文档][paddle inference docs Link]获取更多细节。
+- **Feature** 新发布[Paddle Inference][Paddle Inference Link]支持，已适配时序预测与时序异常检测。浏览[PaddleTS文档][paddle inference docs Link]获取更多细节。
 - **Feature** PaddleTS新增支持[时序分类][models.classify Link]。
 - **Feature** PaddleTS新增引入5个时序深度模型：
   [MTAD-GAT][mtad_gat Link]与[USAD][USAD Link]时序异常检测模型, 
