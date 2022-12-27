@@ -43,7 +43,7 @@ PaddleTS 在此次发布中新增引入以下几个时序深度模型，支持�
 
 
 ### [paddlets.ensemble][ensemble module Link]
-- **Feature** Ensemble可以基于时序表征模型支持[时序聚类][ensemble.repr_cluster Link]与[时序分类][ensemble.repr_classifier Link]任务。
+- **Feature** Ensemble可以基于时序表征模型支持[聚类][ensemble.repr_cluster Link]与[分类][ensemble.repr_classifier Link]。
 - **Feature** [weighting_ensemble.WeightingEnsembleAnomaly][ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link]现在支持时序异常检测。
 - **API Change** Ensemble删除了旧的[ensemble.ensemble_forecaster_base.py][old ensemble_forecaster_base Link], 
   [ensemble.stacking_ensemble_forecaster.py][old stacking_ensemble_forecaster Link]与 
