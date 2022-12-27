@@ -61,7 +61,7 @@ Legend for changelogs:
 ### [paddlets.models][models module Link]
 - **Feature** [Paddle Inference][Paddle Inference Link] is now available for PaddleTS time series forecasting and anomaly detection. See [documentation][paddle inference docs Link] to get more details.
 - **Feature** PaddleTS now supports [time series classification][models.classify Link].
-- **Feature** PaddleTS introduces 5 deep time series models. 
+- **Feature** PaddleTS releases 5 deep time series models. 
   [USAD][USAD Link] and [MTAD-GAT][mtad_gat Link] for time series anomaly detection,
   [CNN][CNN Link] for time series classification, 
   [SCINet][SCINet Link] and [TFT][TFT Link] for time series forecasting.
