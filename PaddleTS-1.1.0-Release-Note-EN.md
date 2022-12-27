@@ -133,8 +133,8 @@ Legend for changelogs:
 
 
 [pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline
-[pipeline recursive_predict Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline/pipeline.py#264
-[pipeline recursive_predict_proba Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline/pipeline.py#284
+[pipeline recursive_predict Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline/pipeline.py#L264
+[pipeline recursive_predict_proba Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline/pipeline.py#L284
 
 
 [transform module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform
