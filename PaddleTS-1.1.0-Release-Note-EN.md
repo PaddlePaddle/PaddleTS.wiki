@@ -87,60 +87,60 @@ Legend for changelogs:
   Link].
 
 
-[automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/automl
-[search_space_configer.paddlets_default_search_space Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/automl/search_space_configer.py#L211
-[autots.fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/automl/autots.py#L179
+[automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl
+[search_space_configer.paddlets_default_search_space Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl/search_space_configer.py#L211
+[autots.fit Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl/autots.py#L179
 
 
-[datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/datasets
+[datasets module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/datasets
 
 
-[ensemble module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/ensemble
-[ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/ensemble/weighting_ensemble.py#L220
-[ensemble.base Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/ensemble/base.py
-[ensemble.stacking_ensemble Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/ensemble/stacking_ensemble.py
-[ensemble.weighting_ensemble Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/ensemble/weighting_ensemble.py
+[ensemble module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble
+[ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/weighting_ensemble.py#L220
+[ensemble.base Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/base.py
+[ensemble.stacking_ensemble Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/stacking_ensemble.py
+[ensemble.weighting_ensemble Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/weighting_ensemble.py
 
 
-[metrics module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/metrics
-[metrics.base.Metric Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/metrics/base.py#L16
-[MetricContainer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/metrics/metrics.py#L353
+[metrics module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics
+[metrics.base.Metric Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics/base.py#L16
+[MetricContainer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics/metrics.py#L353
 
-[models module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models
-[models.classify Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/classify
-[anomaly dl models Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl
-[adapter Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/data_adapter.py
-[models.check_tsdataset Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/utils.py#L46
-[smooth_l1_loss_vae Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/utils.py#L258
-[AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/autoencoder.py
-[ensemble.repr_cluster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/representation/task/repr_cluster.py
-[ensemble.repr_classifier Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/representation/task/repr_classifier.py
-[USAD Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/usad.py
-[mtad_gat Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/mtad_gat.py
-[CNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/anomaly/dl/usad.py
-[RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/rnn.py
-[SCINet Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/scinet.py
-[TFT Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/tft.py
-[Informer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/informer.py
-[DeepAR Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/models/forecasting/dl/deepar.py
-
-
-[pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/pipeline
-[pipeline recursive_predict Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/pipeline/pipeline.py#264
-[pipeline recursive_predict_proba Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/pipeline/pipeline.py#284
+[models module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models
+[models.classify Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/classify
+[anomaly dl models Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl
+[adapter Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/data_adapter.py
+[models.check_tsdataset Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/utils.py#L46
+[smooth_l1_loss_vae Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/utils.py#L258
+[AutoEncoder Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/autoencoder.py
+[ensemble.repr_cluster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/task/repr_cluster.py
+[ensemble.repr_classifier Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/representation/task/repr_classifier.py
+[USAD Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/usad.py
+[mtad_gat Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/mtad_gat.py
+[CNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/usad.py
+[RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/rnn.py
+[SCINet Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/scinet.py
+[TFT Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/tft.py
+[Informer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/informer.py
+[DeepAR Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/deepar.py
 
 
-[transform module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/transform
+[pipeline module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline
+[pipeline recursive_predict Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline/pipeline.py#264
+[pipeline recursive_predict_proba Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/pipeline/pipeline.py#284
 
 
-[utils module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/utils
+[transform module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/transform
 
 
-[xai module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/xai
-[xai.shap_explainer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/xai/post_hoc/shap_explainer.py
-[xai.ante_hoc Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/xai/ante_hoc
-[xai.tft_exp Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.1.0/paddlets/xai/ante_hoc/tft_exp.py
+[utils module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/utils
+
+
+[xai module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/xai
+[xai.shap_explainer Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/xai/post_hoc/shap_explainer.py
+[xai.ante_hoc Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/xai/ante_hoc
+[xai.tft_exp Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/xai/ante_hoc/tft_exp.py
 
 
 [Paddle Inference Link]: https://www.paddlepaddle.org.cn/paddle/paddleinference
-[paddle inference docs Link]: https://paddlets.readthedocs.io/en/1.1.0/source/modules/models/paddle_inference.html
+[paddle inference docs Link]: https://paddlets.readthedocs.io/en/main/source/modules/models/paddle_inference.html
