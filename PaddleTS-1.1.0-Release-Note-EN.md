@@ -45,9 +45,9 @@ Legend for changelogs:
 ### [paddlets.ensemble][ensemble module Link]
 - **Feature** Ensemble now supports representation-based time series [cluster][ensemble.repr_cluster Link] and [classification][ensemble.repr_classifier Link].
 - **Feature** [weighting_ensemble.WeightingEnsembleAnomaly][ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link] now supports anomaly detection.
-- **API Change** Ensemble removes old ensemble.ensemble_forecaster_base.py, 
-  ensemble.stacking_ensemble_forecaster.py and 
-  ensemble.weighting_ensemble_forecaster.py modules, replaces with new 
+- **API Change** Ensemble removes old [ensemble.ensemble_forecaster_base.py][old ensemble_forecaster_base Link], 
+  [ensemble.stacking_ensemble_forecaster.py][old stacking_ensemble_forecaster Link] and 
+  [ensemble.weighting_ensemble_forecaster.py][old weighting_ensemble_forecaster Link] modules, replaces with new 
   [ensemble.base.py][ensemble.base Link], 
   [ensemble.stacking_ensemble.py][ensemble.stacking_ensemble Link] and
   [ensemble.weighting_ensemble.py][ensemble.weighting_ensemble Link] modules, respectively.
@@ -100,6 +100,9 @@ Legend for changelogs:
 [ensemble.base Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/base.py
 [ensemble.stacking_ensemble Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/stacking_ensemble.py
 [ensemble.weighting_ensemble Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/ensemble/weighting_ensemble.py
+[old ensemble_forecaster_base Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/ensemble/ensemble_forecaster_base.py
+[old stacking_ensemble_forecaster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/ensemble/stacking_ensemble_forecaster.py
+[old weighting_ensemble_forecaster Link]: https://github.com/PaddlePaddle/PaddleTS/blob/1.0.2/paddlets/ensemble/weighting_ensemble_forecaster.py
 
 
 [metrics module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/metrics
