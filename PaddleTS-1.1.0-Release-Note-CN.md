@@ -44,17 +44,17 @@ PaddleTS 在此次发布中新增引入以下深度时序模型，支持时序�
 ### [paddlets.ensemble][ensemble module Link]
 - **Feature** Ensemble可以基于时序表征模型支持[聚类][ensemble.repr_cluster Link]与[分类][ensemble.repr_classifier Link]。
 - **Feature** [weighting_ensemble.WeightingEnsembleAnomaly][ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link]现在支持时序异常检测。
-- **API Change** Ensemble删除了旧的[ensemble.ensemble_forecaster_base.py][old ensemble_forecaster_base Link], 
+- **API Change** Ensemble删除旧[ensemble.ensemble_forecaster_base.py][old ensemble_forecaster_base Link], 
   [ensemble.stacking_ensemble_forecaster.py][old stacking_ensemble_forecaster Link]与 
-  [ensemble.weighting_ensemble_forecaster.py][old weighting_ensemble_forecaster Link]模块，并分别替换为新的
+  [ensemble.weighting_ensemble_forecaster.py][old weighting_ensemble_forecaster Link]模块，并分别替换为新
   [ensemble.base.py][ensemble.base Link], 
   [ensemble.stacking_ensemble.py][ensemble.stacking_ensemble Link]与
   [ensemble.weighting_ensemble.py][ensemble.weighting_ensemble Link]模块。
 
 
 ### [paddlets.metrics][metrics module Link]
-- **Optimization** 我们对[metrics.base.Metric][metrics.base.Metric Link]做了一些内部优化，使其工作更稳定。
-- **API Change** [metric.metric.MetricContainer][MetricContainer Link]构造函数移除了旧的 *metric_names* 参数, 并替换为新的 *metrics* 参数。
+- **Optimization** 对[metrics.base.Metric][metrics.base.Metric Link]做了一些内部优化，使其工作更稳定。
+- **API Change** [metric.metric.MetricContainer][MetricContainer Link]构造函数移除旧 *metric_names* 参数, 并替换为新 *metrics* 参数。
 
 
 ### [paddlets.models][models module Link]
