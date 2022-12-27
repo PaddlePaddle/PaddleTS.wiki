@@ -2,7 +2,7 @@
 
 ## 新增模型
 
-PaddleTS 在此次发布中新增引入以下几个时序深度模型，支持时序分类、预测、以及异常检测。
+PaddleTS 在此次发布中新增引入以下深度时序模型，支持时序分类、预测以及异常检测。
 
 - [USAD(UnSupervised Anomaly Detection)][USAD Link]
 - [MTAD-GAT(Multivariate Time-series Anomaly Detection via Graph Attention Network)][mtad_gat Link]
@@ -29,7 +29,7 @@ PaddleTS 在此次发布中新增引入以下几个时序深度模型，支持�
 
 **Optimization**: 这是一个对存量功能在计算或内存层面的优化。
  
-**API Change**: 这是一个涉及接口修改的更新，可能需要用户修改代码已使用最新接口。
+**API Change**: 这是一个涉及接口修改的更新，可能需要用户修改代码使用最新接口。
 
 **Fix**: 这是一个修复之前版本中不符合预期，或无法正常使用的功能的更新。
 
