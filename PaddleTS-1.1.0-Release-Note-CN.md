@@ -82,7 +82,7 @@ PaddleTS 在此次发布中新增引入以下几个时序深度模型，支持�
 - **Feature** PaddleTS新增[模型可解释性][xai module Link]能力，它包括模型无关的可解释性与模型相关的可解释性。具体来说，
   [模型无关的可解释性][xai.shap_explainer Link]可以解释预测结果如何生成。
   [模型相关的可解释性][xai.ante_hoc Link]提供了对时间序列模型的可解释结果的可视化能力，
-  其[ante_hoc.tft_exp][xai.tft_exp Link]模块是基于最新发布的[TFT 时序预测模型][TFT Link]实现的。
+  其[ante_hoc.tft_exp][xai.tft_exp Link]模块是基于最新发布的[TFT][TFT Link]时序预测模型实现的。
 
 
 [automl module Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/automl
