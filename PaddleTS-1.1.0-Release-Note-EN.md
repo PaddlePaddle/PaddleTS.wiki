@@ -5,9 +5,9 @@
 PaddleTS releases the following new models for time series classification, anomaly detection, and forecasting:
 
 - [USAD(UnSupervised Anomaly Detection)][USAD Link]
-- [Inception Time][Inception Time Link]
 - [MTAD-GAT(Multivariate Time-series Anomaly Detection via Graph Attention Network)][mtad_gat Link]
 - [CNN(Convolutional Neural Network)][CNN Link]
+- [Inception Time][Inception Time Link]
 - [SCINet(Sample Convolution and Interaction Network)][SCINet Link]
 - [TFT(Temporal Fusion Transformer)][TFT Link]
 
