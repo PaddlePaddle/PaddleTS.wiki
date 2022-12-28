@@ -5,6 +5,7 @@
 PaddleTS releases the following new models for time series classification, anomaly detection, and forecasting:
 
 - [USAD(UnSupervised Anomaly Detection)][USAD Link]
+- [Inception Time][Inception Time Link]
 - [MTAD-GAT(Multivariate Time-series Anomaly Detection via Graph Attention Network)][mtad_gat Link]
 - [CNN(Convolutional Neural Network)][CNN Link]
 - [SCINet(Sample Convolution and Interaction Network)][SCINet Link]
@@ -43,7 +44,6 @@ Legend for changelogs:
 
 
 ### [paddlets.ensemble][ensemble module Link]
-- **Feature** Ensemble now supports representation-based time series [cluster][ensemble.repr_cluster Link] and [classification][ensemble.repr_classifier Link].
 - **Feature** [weighting_ensemble.WeightingEnsembleAnomaly][ensemble.weighting_ensemble.WeightingEnsembleAnomaly Link] now supports anomaly detection.
 - **API Change** Ensemble removes old [ensemble.ensemble_forecaster_base.py][old ensemble_forecaster_base Link], 
   [ensemble.stacking_ensemble_forecaster.py][old stacking_ensemble_forecaster Link] and 
@@ -61,10 +61,11 @@ Legend for changelogs:
 ### [paddlets.models][models module Link]
 - **Feature** [Paddle Inference][Paddle Inference Link] is now available for PaddleTS time series forecasting and anomaly detection. See [documentation][paddle inference docs Link] to get more details.
 - **Feature** PaddleTS now supports [time series classification][models.classify Link].
-- **Feature** PaddleTS releases 5 deep time series models. 
+- **Feature** PaddleTS releases 6 deep time series models. 
   [USAD][USAD Link] and [MTAD-GAT][mtad_gat Link] for time series anomaly detection,
-  [CNN][CNN Link] for time series classification, 
+  [CNN][CNN Link] and [Inception Time][Inception Time Link] for time series classification, 
   [SCINet][SCINet Link] and [TFT][TFT Link] for time series forecasting.
+- **Feature** PaddleTS now supports representation-based time series [cluster][ensemble.repr_cluster Link] and [classification][ensemble.repr_classifier Link].
 - **Feature** [AutoEncoder][AutoEncoder Link], [VAE][VAE Link], [AnomalyTransformer][AnomalyTransformer Link],
   [MTAD-GAT][mtad_gat Link] and [USAD][USAD Link]
   anomaly detection models now support adjusting predict results according to ground truth label 
@@ -82,10 +83,16 @@ Legend for changelogs:
 
 
 ### [paddlets.xai][xai module Link]
+<!-- - **Feature** PaddleTS now supports [model explanation][xai module Link]. More specifically,
+  [model-agnostic explanation][xai.shap_explainer Link] provides the ability of explaining how a prediction is generated.
+  [model-specific explanation][xai.ante_hoc Link] provides visualization of explainable results of time series models, 
+  in this release, model-specific explanation module uses newly-released [TFT][TFT Link] model to implement [ante_hoc.tft_exp][xai.tft_exp 
+  Link].
+-->
 - **Feature** PaddleTS now supports [model explanation][xai module Link]. More specifically,
-  [model-agnostic explanation][xai.shap_explainer Link] provides a variety of "model independent" explanation frameworks, 
+  [post hoc explanation][xai.shap_explainer Link] provides a variety of "model independent" explanation frameworks,
   which can be used to explain any PaddleTS model or pipeline;
-  [model-specific explanation][xai.ante_hoc Link] is based on a special model design,
+  [ante hoc explanation][xai.ante_hoc Link] is based on a special model design,
   which can simultaneously output the prediction results and model explanation. 
   In this release, model-specific explanation module uses newly-released [TFT][TFT Link] model to implement [ante_hoc.tft_exp][xai.tft_exp 
   Link].
@@ -127,6 +134,7 @@ Legend for changelogs:
 [mtad_gat Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/mtad_gat.py
 [USAD Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/anomaly/dl/usad.py
 [CNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/classify/dl/cnn.py
+[Inception Time Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/classify/dl/inception_time.py
 [RNN Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/rnn.py
 [SCINet Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/scinet.py
 [TFT Link]: https://github.com/PaddlePaddle/PaddleTS/blob/main/paddlets/models/forecasting/dl/tft.py
